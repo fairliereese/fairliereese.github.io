@@ -110,6 +110,25 @@
 		cursor: zoom-in;
 	}
 
+	&[data-columns="single"] {
+
+		.gallery__wrap {
+			margin-left: 0;
+			margin-right: 0;
+		}
+
+		.gallery__item {
+			float: none;
+			width: 100%;
+			padding: 0;
+			margin-bottom: 10px;
+
+			&:last-child {
+				margin-bottom: 0;
+			}
+		}
+	}
+
 	&[data-columns="3"] {
 
 		.gallery__item {

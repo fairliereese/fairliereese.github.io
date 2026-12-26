@@ -12,7 +12,7 @@ header_settings:
 
 menu_settings:
   menu_items:
-    - title: 'Blog / Tutorials'
+    - title: 'Posts'
       url: '/'
     - title: 'Projects'
       url: '/projects/'
@@ -36,7 +36,7 @@ social_settings:
   github_url: 'https://github.com/fairliereese'
   orcid_url: 'https://orcid.org/0000-0002-9240-0102'
   scholar_url: 'https://scholar.google.com/citations?user=SgA5IcgAAAAJ&hl=en'
-  twitter_url: 'https://bsky.app/profile/fairlie.bsky.social'
+  bluesky_url: 'https://bsky.app/profile/fairlie.bsky.social'
   linkedin_url: 'https://www.linkedin.com/in/fairlie-reese-a930a5b7/'
 
 color_settings:
@@ -52,11 +52,11 @@ color_settings:
   error_color: '#D64541'
 
 font_settings:
-  font_embed: '<link href="https://fonts.googleapis.com/css?family=Merriweather:300,400|Muli:400,400i,600" rel="stylesheet">'
+  font_embed: '<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400&family=Montserrat:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet">'
   title_font: '"Merriweather", sans-serif'
-  body_font: '"Muli", sans-serif'
+  body_font: '"Montserrat", sans-serif'
   regular_weight: 400
-  bold_weight: 600
+  bold_weight: 700
   site_title:
     small_size: 25
     medium_size: 30
@@ -119,12 +119,12 @@ font_settings:
     letter_spacing: 0
     line_height: 1.6
   p:
-    small_size: 16
-    medium_size: 18
-    large_size: 20
+    small_size: 15
+    medium_size: 16
+    large_size: 17
     weight: 400
     letter_spacing: 0
-    line_height: 1.6
+    line_height: 1.7
   blockquote:
     small_size: 25
     medium_size: 35

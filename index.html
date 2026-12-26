@@ -26,7 +26,14 @@ sidebar_image: /images/img/c2c12_rnascope.png
 
 			<div class="blog-post__content">
 				<p>{{ post.excerpt }}</p>
-				<p><a href="{{ post.url | relative_url }}" class="button">Read More</a>
+				{% if post.catalan_url %}
+				<p class="blog-post__actions">
+					<a href="{{ post.url | relative_url }}" class="button">Read (English)</a>
+					<a href="{{ post.catalan_url | relative_url }}" class="button">Llegeix (català)</a>
+				</p>
+				{% else %}
+				<p><a href="{{ post.url | relative_url }}" class="button">Read More</a></p>
+				{% endif %}
 			</div>
 
 		</article>

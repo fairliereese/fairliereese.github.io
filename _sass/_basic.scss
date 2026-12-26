@@ -174,8 +174,13 @@ p, ul, ol {
 		font-size: $p-large;
 	}
 
-	strong {
+	strong, b {
 		font-weight: $bold-weight;
+		color: $text-dark-color;
+	}
+
+	em, i {
+		font-style: italic;
 	}
 
 	&:first-child {
