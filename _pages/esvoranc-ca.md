@@ -4,7 +4,7 @@ permalink: /blog/esvoranc-ca
 title: "Consolidació: Reflexions científiques i personals sobre l'esvoranc del Putxet"
 date: 2026-12-23 00:00:00
 featured_image: '/images/img/esvoranc/esvoranc_02.png'
-sidebar_image: '/images/img/pillars_guell.jpg'
+sidebar_image: '/images/img/esvoranc/esvoranc_sidebar.jpg'
 excerpt: "Reflexions científiques i personals sobre l'esvoranc del juliol de 2026 al Putxet, Barcelona."
 ---
 
